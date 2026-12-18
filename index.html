@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TABULEIROVERSE — Recomendações e Regras de Board Games</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Link para o arquivo CSS -->
+  <link rel="stylesheet" href="style.css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <a href="#" class="logo">ZONA DO <span>Tabuleiro</span></a>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#jogos">Jogos</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-tag">Explore o mundo dos jogos de tabuleiro</div>
+    <h1>O próximo jogo que vai <span>reunir sua mesa.</span></h1>
+    <p>Descubra recomendações certeiras, aprenda as regras de forma simples e escolha a melhor estratégia para a sua próxima noite de jogatina.</p>
+    <a href="#jogos" class="btn-primary">Explorar Jogos</a>
+    <a href="#sobre" class="scroll-arrow">⌄</a>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="about" id="sobre">
+    <h2>O que você encontra no TABULEIROVERSE?</h2>
+    <p>Um espaço dedicado a quem ama board games. Aqui você encontra indicações, resumos rápidos e guias de como jogar sem complicação.</p>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <span class="feature-icon">🎲</span>
+        <h3>Recomendações</h3>
+        <p>Descubra jogos selecionados para diferentes grupos, desde partidas rápidas até duelos estratégicos.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">📜</span>
+        <h3>Como Jogar</h3>
+        <p>Explicações diretas ao ponto e passo a passo das regras para você ensinar na mesa em minutos.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">⭐</span>
+        <h3>Avaliações</h3>
+        <p>Confira notas, tempo de partida e número ideal de jogadores antes de escolher seu próximo jogo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO DE JOGOS -->
+  <section class="catalog" id="jogos">
+    <div class="catalog-header">
+      <h2>Explore o universo dos <span>board games</span></h2>
+      <p>Uma seleção de jogos para noites memoráveis com os amigos.</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="Todos">Todos</button>
+      <button class="filter-btn" data-filter="Dedução Social">Dedução Social</button>
+      <button class="filter-btn" data-filter="Party Game">Party Game</button>
+      <button class="filter-btn" data-filter="Rápidos">Rápidos</button>
+      <button class="filter-btn" data-filter="Estratégia">Estratégia</button>
+    </div>
+
+    <div class="games-grid" id="games-grid">
+      <!-- Os cards são gerados automaticamente pelo script.js -->
+    </div>
+  </section>
+
+  <!-- MODAL DE REGRAS -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="game-category" id="modal-category"></div>
+      <h2 id="modal-title"></h2>
+      <div class="modal-meta" id="modal-meta"></div>
+      <p id="modal-desc" class="modal-desc"></p>
+      <h3>Como jogar (Passo a passo):</h3>
+      <ol id="modal-rules"></ol>
+      <div id="modal-pdf"></div>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 TABULEIROVERSE — Feito para apaixonados por jogos de tabuleiro.
+  </footer>
+
+  <!-- Link para o arquivo JavaScript -->
+  <script src="style.css/java.script/script.js"></script>
+</body>
+</html>
