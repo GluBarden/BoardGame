@@ -24,7 +24,7 @@ const jogos = [
     titulo: "Shadow House Masquerade",
     categoria: "Dedução Social",
     nota: "7.8/10",
-    jogadores: "3 a 6 jogadores",
+    jogadores: "3 a 8 jogadores",
     tempo: "15 min",
     // LINK DA IMAGEM AQUI:
     imagem: "./image/shadowhouse.jpg",
@@ -44,7 +44,7 @@ const jogos = [
     titulo: "Trio",
     categoria: "Rápidos",
     nota: "8.2/10",
-    jogadores: "3 a 6 jogadores",
+    jogadores: "2 a 8 jogadores",
     tempo: "15 min",
     // LINK DA IMAGEM AQUI:
     imagem: "./image/trio.png",
