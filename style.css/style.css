@@ -74,13 +74,13 @@ nav a:hover {
 /* ========== HERO SECTION ========== */
 /* ========== HERO SECTION (Fundo com Floresta Pixelada e Castelos) ========== */
 .hero {
-  min-height: 100vh;
+  min-height: 85vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 140px 20px 80px;
+  padding: 140px 20px 40px;
   position: relative;
   overflow: hidden;
 
@@ -95,14 +95,28 @@ nav a:hover {
 }
 
 /* Adiciona um leve brilho/névoa ambar ao redor do botão e do título */
+/* 1. No .hero::before (diminua de 250px para 80px ou 100px) */
 .hero::before {
   content: '';
   position: absolute;
   bottom: 0;
   left: 0;
   width: 100%;
-  height: 250px;
-  background: linear-gradient(to top, var(--bg-dark), transparent);
+  height: 80px; /* Bem mais curto! */
+  background: linear-gradient(to top, var(--bg-dark) 0%, transparent 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* 2. No .about::before (diminua de 150px para 80px ou 100px) */
+.about::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px; /* Bem mais curto! */
+  background: linear-gradient(to bottom, var(--bg-dark) 0%, transparent 100%);
   pointer-events: none;
   z-index: 1;
 }
@@ -228,6 +242,16 @@ nav a:hover {
   gap: 28px;
   max-width: 1100px;
   margin: 0 auto;
+}
+
+/* Dá mais espaço entre o subtítulo e os cards */
+.about > p {
+  margin: 0 auto 48px; /* Aumente o 48px para 60px se quiser ainda mais longe */
+}
+
+/* Garante o espaço mesmo se o <p> estiver dentro de outra div */
+.features-grid {
+  margin-top: 48px; /* Empurra os 3 cards para baixo */
 }
 
 .feature-card {
