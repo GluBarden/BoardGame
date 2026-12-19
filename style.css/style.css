@@ -557,3 +557,39 @@ footer {
   color: var(--text-muted);
   font-size: 0.85rem;
 }
+/* ========== MENU HAMBÚRGUER (MOBILE) ========== */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    margin-right: 16px; /* Aumente para 20px ou 24px se quiser mais para a esquerda */
+  }
+}
+
+  .nav-links {
+    display: none; /* Esconde os links por defeito no telemóvel */
+    flex-direction: column;
+    position: absolute;
+    top: 70px; /* Ajusta conforme a altura do teu header */
+    right: 0;
+    width: 100%;
+    background-color: #0f1419;
+    padding: 20px 0;
+    text-align: center;
+    gap: 18px;
+    border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+    z-index: 1000;
+  }
+
+  .nav-links.active {
+    display: flex; /* Mostra os links quando clicas no botão */
+  }
+}

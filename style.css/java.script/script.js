@@ -195,3 +195,23 @@ filterButtons.forEach(btn => {
 
 // Inicializar
 renderGames();
+
+// ========== MENU HAMBÚRGUER ==========
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+    // Alterna entre o ícone ☰ e o ✕
+    menuToggle.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
+  });
+
+  // Fecha o menu automaticamente ao clicar num link
+  navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("active");
+      menuToggle.textContent = "☰";
+    });
+  });
+}
