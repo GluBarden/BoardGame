@@ -74,13 +74,13 @@ nav a:hover {
 /* ========== HERO SECTION ========== */
 /* ========== HERO SECTION (Fundo com Floresta Pixelada e Castelos) ========== */
 .hero {
-  min-height: 85vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
   text-align: center;
-  padding: 140px 20px 40px;
+  padding: 140px 20px 105px;
   position: relative;
   overflow: hidden;
 
@@ -107,7 +107,13 @@ nav a:hover {
   pointer-events: none;
   z-index: 1;
 }
-
+/* ========== SEÇÃO SOBRE (com mais espaço no topo) ========== */
+.about {
+  position: relative;
+  padding: 160px 8% 90px; /* O 160px em cima empurra o título para baixo */
+  text-align: center;
+  background-color: var(--bg-dark);
+}
 /* 2. No .about::before (diminua de 150px para 80px ou 100px) */
 .about::before {
   content: "";
